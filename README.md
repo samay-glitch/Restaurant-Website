@@ -26,3 +26,13 @@ This project showcases a professional restaurant landing page with menu, gallery
 - HTML5
 - CSS3
 - JavaScript
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](https://github.com/user-attachments/assets/b28c4927-7025-4f46-9c8a-b433d0426fa7)
+
+### Menu Page
+
+![Menu Page](https://github.com/user-attachments/assets/8b791539-e984-41ed-9734-481274dd2065)
