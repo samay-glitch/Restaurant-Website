@@ -5,7 +5,7 @@ This project showcases a professional restaurant landing page with menu, gallery
 
 ## 🚀 Live Demo
 
-[View Website](https://classy-taiyaki-10492f.netlify.app/)
+[View Website](restaurant-website-eight-rose.vercel.app)
 
 ## 📌 Features
 
