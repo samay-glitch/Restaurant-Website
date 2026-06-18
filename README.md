@@ -5,7 +5,7 @@ This project showcases a professional restaurant landing page with menu, gallery
 
 ## 🚀 Live Demo
 
-[View Website](restaurant-website-eight-rose.vercel.app)
+[View Website](https://restaurant-website-eight-rose.vercel.app)
 
 ## 📌 Features
 
